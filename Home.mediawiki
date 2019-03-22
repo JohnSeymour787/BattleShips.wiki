@@ -6,5 +6,7 @@
 * Ryan Thornton – 101624647
 * Jessie Su – 100086893
 * Jack Bendtsen – 101111482
+
 This is a test paragraph.
+
 Line 2.
