@@ -1,16 +1,15 @@
 Players start off by placing their ships on a 10 x 10 grid. 
 
 
-Rules:
+## **Rules:**
 
 
 * Ships cannot be placed on top of each other.
 * Ships cannot be placed diagonally.
 * The entire ships needs to be placed within the boundary of the grid.
-* 
 
 
-Mechanics:
+## **Mechanics:**
 
 
 * Ships can be rotated 90 degrees during the placement phase.
