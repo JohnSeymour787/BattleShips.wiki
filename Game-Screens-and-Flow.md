@@ -1,1 +1,1 @@
-second page
+![](https://www.mobygames.com/game/c64/battleship_/screenshots/gameShotId,252830/)
