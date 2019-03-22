@@ -1,4 +1,4 @@
-# Welcome to the BattleShips!
+# Welcome to BattleShips!
 
 ## Team Members:
 * Natalie Sholakis – 101617663
