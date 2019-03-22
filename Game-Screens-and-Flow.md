@@ -1,1 +1,1 @@
-![](https://www.mobygames.com/game/c64/battleship_/screenshots/gameShotId,252830/)
+![](https://www.mobygames.com/images/shots/l/252830-battleship-commodore-64-screenshot-title.png)
