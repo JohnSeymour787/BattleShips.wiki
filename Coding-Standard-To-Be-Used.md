@@ -29,7 +29,7 @@ Additionally, field names should start with an _ (underscore).
 
 Other coding standards we will be using include:
 * Indents with 4 spaces per tab.
-* All comments about the line/s they are referring to
+* All comments above the line/s they are referring to
 * Comments on complex code blocks
 * Underscores restricted for use at the start of field names only
 * Meaningful identifier names explaining what the method does/what values the variable is meant to store
