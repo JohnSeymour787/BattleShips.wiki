@@ -4,7 +4,8 @@ Tools:
 
 * Manual Conversion
       
-      * d
+      - Reading the existing code and manually retyping it out in C# on Visual Studio
 * Automatic Conversion
       
-      * d
+      - Code Converting Websites (e.g. http://converter.telerik.com/ )
+      - Visual Studio Plugins (e.g. ICSharpCode.CodeConverter)
