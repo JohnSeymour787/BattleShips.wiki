@@ -3,12 +3,12 @@ For our C# conversion program, we will be following Microsoft's C# naming conven
 The naming convention for identifiers used is found [here](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalization-conventions).
 
 * PascalCase:
-* * Class Names
-* * Method and Constructor Names
-* * Property Names
-* * Constants
-* * Enumerated type names
-* * Interfaces
+ * Class Names
+ * Method and Constructor Names
+ * Property Names
+ * Constants
+ * Enumerated type names
+ * Interfaces
 
 * camelCase:
 * * Method arguments/parameters
