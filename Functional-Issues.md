@@ -11,4 +11,4 @@ John:
 Explosion image resource but no explosions in-game (someone else can add this to their list)
 ^ Also a splash image resource that I don't think is used
 
-Also does all audio work? Didnt test with audio
+Also does all audio work? Didn't test with audio.
