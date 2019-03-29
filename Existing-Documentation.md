@@ -4,6 +4,7 @@ The legacy codebase for this version of BattleShips does in fact contain some do
 These comments were written as XML, so that when the project is compiled, a complete XML document is produced.
 
 ### Example
+Most comments are placed before functions. They explain the purpose of the function, as well as the list of parameters used.
 ~~~~
 ''' <summary>
 ''' Draw the buttons associated with a top level menu.
