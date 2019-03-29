@@ -12,3 +12,4 @@ BUGS/FIXME's:
 * Properly Indent Code
 * Un-comment Lines of code that shouldn't be commented
 
+Do the AI difficulties even change anything? Will need to look at code to find out
