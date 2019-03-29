@@ -7,6 +7,4 @@
 * Jessie Su – 100086893
 * Jack Bendtsen – 101111482
 
-This is a test paragraph.
-
-Line 2.
+We are in the process of updating and extending an existing version of BattleShips, which was originally written in Visual Basic using the SwinGame SDK. Our aim is to convert the legacy codebase into C#, while fixing existing bugs and implementing new features into the game.
