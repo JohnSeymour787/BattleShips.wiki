@@ -2,7 +2,7 @@
 For our C# conversion program, we will be following Microsoft's C# naming convention.
 The naming convention for identifiers used is found [here](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalization-conventions).
 
-* PascalCase:
+PascalCase:
 * Class Names
 * Method and Constructor Names
 * Property Names
@@ -10,13 +10,17 @@ The naming convention for identifiers used is found [here](https://docs.microsof
 * Enumerated type names
 * Interfaces
 
-* camelCase:
-* * Method arguments/parameters
-* * Local variables
-* * Field names
+
+
+camelCase:
+* Method arguments/parameters
+* Local variables
+* Field names
+
 
 
 Additionally, field names should start with an _ (underscore).
+
 
 
 Other coding standards we will be using include:
