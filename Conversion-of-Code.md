@@ -1,6 +1,8 @@
-
+There are many possible ways we would go about converting the code from Visual Basic to C#. Some are listed below.
 
 Tools:
 
-* 
-* ThAt'S cRaZy DuDe!1!1!1
+* Manual Conversion
+      * 
+* Automatic Conversion
+      * 
