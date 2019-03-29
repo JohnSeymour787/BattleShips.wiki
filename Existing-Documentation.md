@@ -5,9 +5,15 @@ These comments were written as XML, so that when the project is compiled, a comp
 
 ### Example
 `''' <summary>`
+
 `''' Draw the buttons associated with a top level menu.`
+
 `''' </summary>`
+
 `''' <param name="menu">the index of the menu to draw</param>`
+
 `Private Sub DrawButtons(ByVal menu As Integer)`
+
 `    DrawButtons(menu, 0, 0)`
+
 `End Sub`
