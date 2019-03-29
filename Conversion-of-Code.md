@@ -3,6 +3,8 @@ There are many possible ways we would go about converting the code from Visual B
 Tools:
 
 * Manual Conversion
-      * 
+      
+      * d
 * Automatic Conversion
-      * 
+      
+      * d
