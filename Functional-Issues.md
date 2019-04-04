@@ -9,7 +9,6 @@ John:
 
 Jessie:
 * The current version of BattleShip is not compatible with MacUsers. 
-* Explosion image resource but no explosions in-game (someone else can add this to their list)
-
+* Explosion image resource but no explosions in-game 
 
 Also does all audio work? Didn't test with audio.
