@@ -6,6 +6,7 @@ To Do's:
 * List features to add
 * Revise all comments to make them more understanding
 * Convert code to C#
+* Change ship propery in Player.cs to return a default ship
 
 BUGS/FIXME's:
 
