@@ -16,4 +16,4 @@ BUGS/FIXME's:
 * Main menu buttons do not draw but can still click them
 * Clicking the play button crashes the game
 * Main menu music doesn't load and play
-* Do the AI difficulties even change anything?
+* AI difficulties don't change anything
